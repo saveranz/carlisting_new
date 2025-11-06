@@ -95,7 +95,7 @@ export default function Listing() {
 					<div className="flex items-center gap-2">
 						<button className="px-3 py-1 rounded border" onClick={() => gotoPage(page - 1)} disabled={page === 1}>Prev</button>
 						{Array.from({ length: totalPages }).map((_, i) => (
-							<button key={i} onClick={() => gotoPage(i + 1)} className={`px-3 py-1 rounded ${page === i + 1 ? 'bg-red-600 text-white' : 'border'}`}>
+							<button key={i} onClick={() => gotoPage(i + 1)} className={`px-3 py-1 rounded ${page === i + 1 ? 'bg-blue-600 text-white' : 'border'}`}>
 								{i + 1}
 							</button>
 						))}

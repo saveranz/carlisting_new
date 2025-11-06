@@ -28,7 +28,7 @@ export default function CarCard({ image, name, quantity, onClick }) {
 
       {/* keep a small footer for actions */}
       <div className="p-3 flex items-center justify-end">
-        <button className="text-red-600 hover:text-red-800">View</button>
+        <button className="text-blue-600 hover:text-blue-800">View</button>
       </div>
     </div>
   );

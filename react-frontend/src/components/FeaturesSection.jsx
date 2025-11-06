@@ -7,7 +7,7 @@ const FeaturesSection = ({ onExplore, onOrder }) => {
     <section id="features" className="w-full py-24 bg-gradient-to-b from-white to-gray-50">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-16">
-          <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose RedLine Motors</h3>
+          <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose Velocity Auto</h3>
           <p className="text-gray-600 text-lg">
             Trusted vehicles, transparent pricing, and hassle-free purchase
             experience.

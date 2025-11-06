@@ -15,9 +15,9 @@ const Navbar = ({ onExplore, onOrder, onHome, onOpenModal, onOpenSidePanel }) =>
                 window.history.pushState({}, '', '/');
                 window.dispatchEvent(new PopStateEvent('popstate'));
               }}
-              className="text-2xl md:text-4xl font-bold bg-gradient-to-r from-red-600 to-red-400 bg-clip-text text-transparent focus:outline-none"
+              className="text-2xl md:text-4xl font-bold bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent focus:outline-none"
             >
-              Redline Motors
+              Velocity Auto
             </button>
           </div>
 
@@ -30,7 +30,7 @@ const Navbar = ({ onExplore, onOrder, onHome, onOpenModal, onOpenSidePanel }) =>
                 if (onExplore) onExplore(0);
                 else { window.history.pushState({}, '', '/listing'); window.dispatchEvent(new PopStateEvent('popstate')); }
               }}
-              className="text-red-600 hover:text-red-800 transition-colors font-medium text-sm md:text-base whitespace-nowrap"
+              className="text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm md:text-base whitespace-nowrap"
             >
               Car Listings
             </a>
@@ -42,12 +42,12 @@ const Navbar = ({ onExplore, onOrder, onHome, onOpenModal, onOpenSidePanel }) =>
                 if (onOrder) onOrder();
                 else { window.history.pushState({}, '', '/order'); window.dispatchEvent(new PopStateEvent('popstate')); }
               }}
-              className="text-red-600 hover:text-red-800 transition-colors font-medium text-sm md:text-base whitespace-nowrap"
+              className="text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm md:text-base whitespace-nowrap"
             >
               Order
             </a>
 
-            <a href="#contact" className="text-red-600 hover:text-red-800 transition-colors font-medium text-sm md:text-base whitespace-nowrap">
+            <a href="#contact" className="text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm md:text-base whitespace-nowrap">
               Contact
             </a>
           </div>

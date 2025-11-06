@@ -6,18 +6,21 @@ const HeroSection = ({ onOrder }) => {
     <section className="w-full py-20 md:py-28">
       <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
         <div>
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 mb-6 leading-tight">
-            Drive Home in
-            <span className="bg-gradient-to-r from-red-600 to-red-400 bg-clip-text text-transparent">
-              Style
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
+            Experience{" "}
+            <span className="bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent">
+              Excellence
             </span>
+            <br />
+            in Motion
           </h2>
           <p className="text-gray-600 text-lg mb-8 leading-relaxed">
-            Browse our curated selection of certified pre-owned and new vehicles.
-            Find detailed listings, compare specs, and place an order online
-            with flexible financing options.
+            Discover premium vehicles that redefine luxury and performance. 
+            Our expertly curated collection features the finest automobiles, 
+            each meticulously inspected and ready to deliver an unparalleled 
+            driving experience with comprehensive warranty coverage.
           </p>
-          <PrimaryButton label="Order Now" onClick={onOrder} />
+          <PrimaryButton label="Explore Collection" onClick={onOrder} />
         </div>
 
         <div>

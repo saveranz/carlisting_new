@@ -32,9 +32,9 @@ const user={
 
 
 const VARIANT_CLASSES = {
-    primary: "bg-gradient-to-r from-red-600 to-red-400 text-white",
+    primary: "bg-gradient-to-r from-blue-600 to-blue-400 text-white",
     secondary: "bg-gray-200 text-gray-800",
-    outline: "bg-transparent border border-red-600 text-red-600",
+    outline: "bg-transparent border border-blue-600 text-blue-600",
 };
 
 const PrimaryButton = ({
